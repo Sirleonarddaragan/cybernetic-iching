@@ -476,6 +476,11 @@
     grid-template-columns: 1fr;
   }
 }
+@media (min-width: 741px) {
+  .eco-card.eco-span-full {
+    grid-column: span 2;
+  }
+}
 .eco-card {
   background: #0d121f;
   border: 1px solid #1e293b;
@@ -627,11 +632,13 @@
         <div class="header-title">THE CYBERNETIC I-CHING: HARDWARE ORACLE RUNTIME</div>
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-top:10px; padding-top:10px; border-top:1px solid #1e293b;">
             <button onclick="openEcosystemModal()" style="background: rgba(245, 158, 11, 0.14); border: 1px solid var(--text-gold); color: var(--text-gold); font-family: var(--font-mono); font-size: 11px; font-weight: 700; padding: 6px 12px; border-radius: 4px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; display: inline-flex; align-items: center; gap: 6px;">
-                <span>◈</span> ALL BOOKS &amp; RUNTIMES
+                <span>◈</span> ALL 5 SYSTEMS
             </button>
-            <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
-                <a href="https://www.amazon.com/dp/B0HBRG2WMV" target="_blank" rel="noopener" style="background: rgba(56, 189, 248, 0.12); border: 1px solid var(--text-cyan); color: #fff; font-size: 11px; font-weight: 700; padding: 5px 11px; border-radius: 4px; text-decoration: none; letter-spacing: 0.5px;">📖 ORDER BOOK ON AMAZON</a>
-                <a href="https://www.amazon.com/dp/B0HKCBMQSK" target="_blank" rel="noopener" style="color: var(--text-cyan); font-size: 11px; text-decoration: underline; font-weight: 600;">[ Eastern Cybernetics Series ]</a>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+                <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener" style="background: rgba(19, 195, 255, 0.14); border: 1px solid #13c3ff; color: #38bdf8; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 4px; text-decoration: none;">☕ FUEL LAB (KO-FI)</a>
+                <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener" style="background: rgba(255, 103, 25, 0.14); border: 1px solid #ff6719; color: #fb923c; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 4px; text-decoration: none;">📡 SUBSTACK</a>
+                <a href="https://www.amazon.com/dp/B0HBRG2WMV" target="_blank" rel="noopener" style="background: rgba(56, 189, 248, 0.12); border: 1px solid var(--text-cyan); color: #fff; font-size: 11px; font-weight: 700; padding: 5px 11px; border-radius: 4px; text-decoration: none; letter-spacing: 0.5px;">📖 ORDER BOOK ($9.99+)</a>
+                <a href="https://www.amazon.com/dp/B0HKCBMQSK" target="_blank" rel="noopener" style="color: var(--text-cyan); font-size: 11px; text-decoration: underline; font-weight: 600;">[ Series ]</a>
             </div>
         </div>
     </div>
@@ -704,8 +711,8 @@
 
         <!-- PHYSICAL BOOK DIRECTIVE & PAGE NAVIGATOR -->
         <div class="book-navigator-card">
-            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; padding-bottom: 8px;">
-                <span style="font-size: 11px; font-weight: 700; color: var(--text-gold); letter-spacing: 1.5px;">📖 PHYSICAL REFERENCE DIRECTIVE (THE 352-PAGE REFERENCE MANUAL)</span>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid #334155; padding-bottom: 8px;">
+                <span style="font-size: 11px; font-weight: 700; color: var(--text-gold); letter-spacing: 1.5px;">📖 PHYSICAL REFERENCE DIRECTIVE (352 PAGES · KINDLE $9.99 / PB $24.99 / HC $32.99)</span>
                 <a href="https://www.amazon.com/dp/B0HBRG2WMV" target="_blank" rel="noopener" style="font-size: 10px; color: var(--text-cyan); font-weight: 700; text-decoration: underline;">[ GET PRINT / KINDLE EDITION ➔ ]</a>
             </div>
             <div class="book-nav-grid">
@@ -1025,7 +1032,7 @@
       <div>
         <div class="eco-header-eyebrow">CODEX PRESS // DISTRIBUTED SYSTEMS &amp; ARCHIVE FOLIOS</div>
         <div class="eco-header-title">◈ THE DARAGAN CODEX CONSTELLATION</div>
-        <div class="eco-header-desc">Four sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
+        <div class="eco-header-desc">Five sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
       </div>
       <button class="eco-close-btn" onclick="closeEcosystemModal()" title="Close">&times;</button>
     </div>
@@ -1060,7 +1067,7 @@
       <!-- Volume 2: The Cybernetic Red Book -->
       <div class="eco-card">
         <div class="eco-card-header">
-          <div class="eco-tag">WESTERN CYBERNETICS // VOL 1</div>
+          <div class="eco-tag">STANDALONE CODEX // HARDCOVER &amp; KINDLE</div>
           <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
         </div>
         <div class="eco-card-title">The Cybernetic Red Book</div>
@@ -1131,6 +1138,33 @@
           </a>
           <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
             <span>📖</span> Manual
+          </a>
+        </div>
+      </div>
+
+      <!-- Volume 5: The Arcane Liquidator (Ring -2) -->
+      <div class="eco-card eco-span-full">
+        <div class="eco-card-header">
+          <div class="eco-tag">RING -2 CASE FILES // SPECIAL MASTER RECEIVERSHIP</div>
+          <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
+        </div>
+        <div class="eco-card-title">The Arcane Liquidator // Default Judgment</div>
+        <div class="eco-card-sub">Statutory Receivership &amp; Metrological Parity Suite for Corporate Entity Insolvent Estates</div>
+        <p class="eco-card-desc">
+          Official operational runtime accompanying Volume 1 of The Ring -2 Case Files. Features the 5×5 Martial Wafq parity lock, 0.100 Hz autonomic Faraday cage, Sub-Level 2 telemetry, and the $421.84M USD forensic restitution ledger.
+        </p>
+        <div class="eco-card-pills">
+          <span>5×5 Wafq Resection</span>
+          <span>0.100 Hz Vagal Lock</span>
+          <span>‘Ilm al-Ḥurūf Compiler</span>
+          <span>$421.84M Restitution Escrow</span>
+        </div>
+        <div class="eco-card-actions">
+          <a href="https://sirleonarddaragan.github.io/ring-minus-two/" target="_blank" rel="noopener" class="eco-btn-run">
+            <span>⚡</span> DIFC Terminal
+          </a>
+          <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
+            <span>📖</span> Amazon Catalog
           </a>
         </div>
       </div>
