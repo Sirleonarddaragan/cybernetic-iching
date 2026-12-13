@@ -5,8 +5,8 @@
 [![Live Web Terminal](https://img.shields.io/badge/Live_Terminal-GitHub_Pages-amber?style=for-the-badge&logo=github)](https://sirleonarddaragan.github.io/cybernetic-iching/)
 [![Substack](https://img.shields.io/badge/Substack-Sir_Leonard_Daragan-orange?style=for-the-badge&logo=substack)](https://sirleonarddaragan.substack.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Fuel_the_Lab-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/sirleonarddaragan)
-[![Amazon Book](https://img.shields.io/badge/Amazon-352--Page_Edition_(B0HBRG2WMV)-blue?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HBRG2WMV)
-[![Series](https://img.shields.io/badge/Eastern_Cybernetics_Series-B0HKCBMQSK-06b6d4?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HKCBMQSK)
+[![Codex Press Edition](https://img.shields.io/badge/Codex_Press-Direct_Edition-d6b260?style=for-the-badge)](https://codexpressbooks.com/books/the-cybernetic-i-ching/)
+[![Eastern Cybernetics Series](https://img.shields.io/badge/Eastern_Cybernetics-Series-06b6d4?style=for-the-badge)](https://codexpressbooks.com/books/#eastern-cybernetics)
 
 ---
 
@@ -108,9 +108,9 @@ This software engine is an accompaniment to the monumental reference architectur
 
 * **352 Pages / 112,000 Words:** The complete, exhaustive decompilation of all 64 Hexagram hardware registers and 384 changing line interrupts.
 * **Zero Mysticism:** Formulated through bare-metal systems architecture, feedback loops, Wienerian cybernetics, and information theory.
-* **Collector's Physical Editions:** Available now on Amazon in Case Laminate Hardcover ($32.99), Trade Paperback ($24.99), and Kindle ($9.99).
+* **Direct Digital Edition:** Available now on Codex Press / Written ($8.99 Ebook).
 
-👉 **[Order the Print & Kindle Editions on Amazon (ASIN: B0HBRG2WMV)](https://www.amazon.com/dp/B0HBRG2WMV)** · **[Explore The Eastern Cybernetics Series (B0HKCBMQSK)](https://www.amazon.com/dp/B0HKCBMQSK)**  
+👉 **[Get The Cybernetic I-Ching on Codex Press ($8.99)](https://codexpressbooks.com/books/the-cybernetic-i-ching/)** · **[Explore The Eastern Cybernetics Series](https://codexpressbooks.com/books/#eastern-cybernetics)**  
 👉 **[Read the Author's Field Dispatches on Substack](https://sirleonarddaragan.substack.com)**  
 👉 **[Fuel the Research Lab on Ko-fi](https://ko-fi.com/sirleonarddaragan)**
 
@@ -119,10 +119,10 @@ This software engine is an accompaniment to the monumental reference architectur
 ## 🌌 The Daragan Codex Constellation (All 5 Systems)
 
 * **The Arcane Liquidator // Default Judgment:** [Live Terminal](https://sirleonarddaragan.github.io/ring-minus-two/) · [GitHub](https://github.com/Sirleonarddaragan/ring-minus-two)
-* **Applied Cyber-Occultism:** [Live Suite](https://sirleonarddaragan.github.io/applied-cyber-occultism/) · [Amazon Catalog](https://www.amazon.com/author/sirleonarddaragan)
-* **The Cybernetic I-Ching *(This Runtime)*:** [Live Oracle](https://sirleonarddaragan.github.io/cybernetic-iching/) · [Amazon (`B0HBRG2WMV`)](https://www.amazon.com/dp/B0HBRG2WMV)
-* **The Cybernetic Red Book:** [Live Cleanroom](https://sirleonarddaragan.github.io/cybernetic-red-book/) · [Amazon (`B0HP8N6D8Y`)](https://www.amazon.com/dp/B0HP8N6D8Y)
-* **The Shadow at Gunner's Hall (Poe 1849):** [Live Dossier](https://sirleonarddaragan.github.io/poe-1849/) · [Amazon (`B0HN98S77P`)](https://www.amazon.com/dp/B0HN98S77P)
+* **Applied Cyber-Occultism:** [Live Suite](https://sirleonarddaragan.github.io/applied-cyber-occultism/) · [Codex Press](https://codexpressbooks.com/books/applied-cyber-occultism/)
+* **The Cybernetic I-Ching *(This Runtime)*:** [Live Oracle](https://sirleonarddaragan.github.io/cybernetic-iching/) · [Codex Press](https://codexpressbooks.com/books/the-cybernetic-i-ching/)
+* **The Cybernetic Red Book:** [Live Cleanroom](https://sirleonarddaragan.github.io/cybernetic-red-book/) · [Codex Press](https://codexpressbooks.com/books/the-cybernetic-red-book/)
+* **The Shadow at Gunner's Hall (Poe 1849):** [Live Dossier](https://sirleonarddaragan.github.io/poe-1849/) · [Codex Press](https://codexpressbooks.com/books/the-shadow-at-gunners-hall/)
 
 ---
 
